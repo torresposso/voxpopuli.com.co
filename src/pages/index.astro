@@ -1,17 +1,27 @@
 ---
-
+import "../styles/global.css";
 ---
 
-<html lang="en">
+<html lang="en" data-theme="dark">
 	<head>
 		<meta charset="utf-8" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Astro + Tailwind + daisyUI</title>
 	</head>
-	<body>
-		<h1>Astro</h1>
+	<body class="min-h-screen bg-base-200 flex flex-col items-center justify-center p-4">
+		<div class="card w-96 bg-base-100 shadow-xl border border-base-300">
+			<div class="card-body items-center text-center">
+				<h2 class="card-title text-2xl font-bold mb-2">¡Todo listo! 🚀</h2>
+				<p class="text-base-content/70 mb-4">Tailwind CSS y daisyUI han sido instalados y configurados correctamente en Astro.</p>
+				<div class="card-actions justify-end gap-2">
+					<button class="btn btn-primary">Primary</button>
+					<button class="btn btn-secondary">Secondary</button>
+					<button class="btn btn-accent btn-outline">Accent Outline</button>
+				</div>
+			</div>
+		</div>
 	</body>
 </html>
