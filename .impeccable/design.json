@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-25T00:29:00Z",
+  "title": "Design System: Fundación VoxPopuli",
+  "extensions": {
+    "colorMeta": {
+      "indigo-fundacional": {
+        "role": "primary",
+        "displayName": "Índigo Fundacional",
+        "canonical": "oklch(0.349 0.1206 281.85)",
+        "tonalRamp": [
+          "oklch(0.15 0.12 281.85)",
+          "oklch(0.22 0.12 281.85)",
+          "oklch(0.29 0.12 281.85)",
+          "oklch(0.349 0.1206 281.85)",
+          "oklch(0.46 0.11 281.85)",
+          "oklch(0.58 0.10 281.85)",
+          "oklch(0.72 0.08 281.85)",
+          "oklch(0.86 0.05 281.85)"
+        ]
+      },
+      "naranja-caribe": {
+        "role": "secondary",
+        "displayName": "Naranja Caribe",
+        "canonical": "oklch(0.7187 0.166 57.77)",
+        "tonalRamp": [
+          "oklch(0.28 0.14 57.77)",
+          "oklch(0.38 0.16 57.77)",
+          "oklch(0.48 0.17 57.77)",
+          "oklch(0.58 0.17 57.77)",
+          "oklch(0.7187 0.166 57.77)",
+          "oklch(0.78 0.14 57.77)",
+          "oklch(0.85 0.10 57.77)",
+          "oklch(0.92 0.06 57.77)"
+        ]
+      },
+      "vox-neutral": {
+        "role": "neutral",
+        "displayName": "Vox Neutral",
+        "canonical": "oklch(0.11 0.05 281.85)",
+        "tonalRamp": [
+          "oklch(0.08 0.04 281.85)",
+          "oklch(0.11 0.05 281.85)",
+          "oklch(0.18 0.05 281.85)",
+          "oklch(0.28 0.05 281.85)",
+          "oklch(0.42 0.04 281.85)",
+          "oklch(0.58 0.04 281.85)",
+          "oklch(0.72 0.03 281.85)",
+          "oklch(0.86 0.02 281.85)"
+        ]
+      },
+      "vox-paper": {
+        "role": "neutral",
+        "displayName": "Vox Paper",
+        "canonical": "oklch(0.90 0.04 281.85)",
+        "tonalRamp": [
+          "oklch(0.55 0.05 281.85)",
+          "oklch(0.63 0.05 281.85)",
+          "oklch(0.70 0.05 281.85)",
+          "oklch(0.77 0.05 281.85)",
+          "oklch(0.83 0.04 281.85)",
+          "oklch(0.87 0.04 281.85)",
+          "oklch(0.90 0.04 281.85)",
+          "oklch(0.95 0.02 281.85)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero statements — one per page, uppercase, maximum two words. The megaphone at full volume." },
+      "headline": { "displayName": "Headline", "purpose": "Major section headers. Uppercase or title case. Never sentence case at this scale." },
+      "title": { "displayName": "Title", "purpose": "Sub-section and card headers. Title case." },
+      "body": { "displayName": "Body", "purpose": "All prose. Max 65–75ch. Full contrast on every surface." },
+      "label": { "displayName": "Label", "purpose": "Navigation, buttons, category tags. Uppercase, tracked." }
+    },
+    "shadows": [
+      {
+        "name": "state-hover",
+        "value": "0 4px 16px oklch(0.11 0.05 281.85 / 0.20)",
+        "purpose": "Applied on :hover and :focus-visible for buttons and interactive cards only. Never decorative; never at rest."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-quart",
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Default easing for all transitions. Feels snappy, not bouncy."
+      },
+      {
+        "name": "skew-reveal",
+        "value": "transform 0.4s cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Section entrance and diagonal element reveal. Disable under prefers-reduced-motion."
+      },
+      {
+        "name": "image-reveal",
+        "value": "filter 0.4s ease-out, opacity 0.4s ease-out",
+        "purpose": "Photography hover-reveal (duotone to natural color). Disable under prefers-reduced-motion: show natural color statically."
+      },
+      {
+        "name": "state-fast",
+        "value": "180ms cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Button/link hover state changes. Fast enough to feel responsive."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary CTA Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main conversion action. Naranja Caribe fill, Vox Neutral text, zero radius, uppercase label. Hero variant is skewed.",
+      "html": "<button class=\"ds-btn-primary\">INSCRÍBETE AHORA</button>",
+      "css": ".ds-btn-primary { background: oklch(0.7187 0.166 57.77); color: oklch(0.11 0.05 281.85); padding: 14px 40px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; border: none; border-radius: 0; cursor: pointer; transition: background 180ms cubic-bezier(0.25,1,0.5,1), transform 180ms cubic-bezier(0.25,1,0.5,1), box-shadow 180ms cubic-bezier(0.25,1,0.5,1); } .ds-btn-primary:hover { background: oklch(0.65 0.18 57.77); transform: translateY(-2px); box-shadow: 0 4px 16px oklch(0.11 0.05 281.85 / 0.20); } .ds-btn-primary:focus-visible { outline: 2px solid oklch(0.7187 0.166 57.77); outline-offset: 2px; } .ds-btn-primary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action. Transparent background, orange border and text. Used alongside primary CTA.",
+      "html": "<button class=\"ds-btn-ghost\">CONOCE MÁS</button>",
+      "css": ".ds-btn-ghost { background: transparent; color: oklch(0.7187 0.166 57.77); padding: 14px 40px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; border: 1px solid oklch(0.7187 0.166 57.77); border-radius: 0; cursor: pointer; transition: background 180ms cubic-bezier(0.25,1,0.5,1), box-shadow 180ms cubic-bezier(0.25,1,0.5,1); } .ds-btn-ghost:hover { background: oklch(0.349 0.1206 281.85 / 0.08); box-shadow: 0 4px 16px oklch(0.11 0.05 281.85 / 0.12); } .ds-btn-ghost:focus-visible { outline: 2px solid oklch(0.7187 0.166 57.77); outline-offset: 2px; }"
+    },
+    {
+      "name": "Skewed Hero CTA",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The diagonal variant of the primary CTA. Used in hero sections where the brand's geometric grammar is explicit.",
+      "html": "<button class=\"ds-btn-skewed\"><span class=\"ds-btn-skewed__inner\">INSCRÍBETE AHORA</span></button>",
+      "css": ".ds-btn-skewed { background: oklch(0.7187 0.166 57.77); color: oklch(0.11 0.05 281.85); padding: 0; border: none; border-radius: 0; cursor: pointer; transform: skewX(-8deg); transition: background 180ms cubic-bezier(0.25,1,0.5,1), transform 180ms cubic-bezier(0.25,1,0.5,1); display: inline-block; } .ds-btn-skewed__inner { display: block; padding: 14px 40px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; transform: skewX(8deg); } .ds-btn-skewed:hover { background: oklch(0.65 0.18 57.77); transform: skewX(-8deg) translateY(-2px); } .ds-btn-skewed:focus-visible { outline: 2px solid oklch(0.7187 0.166 57.77); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-btn-skewed { transform: none; } .ds-btn-skewed:hover { transform: none; } .ds-btn-skewed__inner { transform: none; } }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Strictly rectilinear. Underline-style: only a bottom border at rest. Orange bottom on focus.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field__label\" for=\"ds-input-name\">Nombre completo</label><input class=\"ds-field__input\" id=\"ds-input-name\" type=\"text\" placeholder=\"Tu nombre\"></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; } .ds-field__label { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: oklch(0.349 0.1206 281.85); } .ds-field__input { background: oklch(0.90 0.04 281.85); color: oklch(0.11 0.05 281.85); padding: 12px 16px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1rem; font-weight: 400; border: none; border-bottom: 1px solid oklch(0.349 0.1206 281.85 / 0.4); border-radius: 0; outline: none; transition: border-color 180ms cubic-bezier(0.25,1,0.5,1), box-shadow 180ms cubic-bezier(0.25,1,0.5,1); } .ds-field__input:focus { border-bottom-color: oklch(0.7187 0.166 57.77); box-shadow: 0 2px 0 oklch(0.7187 0.166 57.77); } .ds-field__input::placeholder { color: oklch(0.349 0.1206 281.85 / 0.5); }"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Full-width indigo bar. Logo left, navigation links right. Labels uppercase, Vox Paper, orange on hover.",
+      "html": "<nav class=\"ds-nav\"><div class=\"ds-nav__logo\">VOX POPULI</div><ul class=\"ds-nav__links\"><li><a class=\"ds-nav__link\" href=\"#\">Programas</a></li><li><a class=\"ds-nav__link\" href=\"#\">Nosotros</a></li><li><a class=\"ds-nav__link ds-nav__link--cta\" href=\"#\">Inscríbete</a></li></ul></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; background: oklch(0.349 0.1206 281.85); padding: 0 40px; height: 64px; } .ds-nav__logo { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1rem; font-weight: 800; letter-spacing: 0.08em; color: oklch(0.90 0.04 281.85); } .ds-nav__links { display: flex; align-items: center; gap: 32px; list-style: none; margin: 0; padding: 0; } .ds-nav__link { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: oklch(0.90 0.04 281.85); text-decoration: none; transition: color 150ms cubic-bezier(0.25,1,0.5,1); } .ds-nav__link:hover { color: oklch(0.7187 0.166 57.77); } .ds-nav__link--cta { background: oklch(0.7187 0.166 57.77); color: oklch(0.11 0.05 281.85); padding: 8px 20px; } .ds-nav__link--cta:hover { background: oklch(0.65 0.18 57.77); color: oklch(0.11 0.05 281.85); }"
+    },
+    {
+      "name": "Program Card",
+      "kind": "card",
+      "refersTo": "button-primary",
+      "description": "Content card for program listings. Paper background, zero radius, generous padding, no decorative shadow.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card__tag\">DIPLOMADO</div><h3 class=\"ds-card__title\">Derechos Humanos y Liderazgo Comunitario</h3><p class=\"ds-card__body\">Formación integral para ciudadanos y organizaciones del Caribe colombiano comprometidos con la paz y la convivencia.</p><a class=\"ds-card__cta\" href=\"#\">VER PROGRAMA</a></article>",
+      "css": ".ds-card { background: oklch(0.90 0.04 281.85); padding: 32px; border-radius: 0; border: 1px solid oklch(0.349 0.1206 281.85 / 0.12); display: flex; flex-direction: column; gap: 16px; transition: box-shadow 180ms cubic-bezier(0.25,1,0.5,1), transform 180ms cubic-bezier(0.25,1,0.5,1); } .ds-card:hover { box-shadow: 0 4px 16px oklch(0.11 0.05 281.85 / 0.12); transform: translateY(-2px); } .ds-card__tag { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: oklch(0.7187 0.166 57.77); } .ds-card__title { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1.25rem; font-weight: 700; line-height: 1.3; color: oklch(0.11 0.05 281.85); margin: 0; } .ds-card__body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 1rem; font-weight: 400; line-height: 1.6; color: oklch(0.11 0.05 281.85 / 0.8); margin: 0; } .ds-card__cta { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: oklch(0.7187 0.166 57.77); text-decoration: none; align-self: flex-start; transition: color 150ms; } .ds-card__cta:hover { color: oklch(0.65 0.18 57.77); }"
+    },
+    {
+      "name": "Section Diagonal Divider",
+      "kind": "custom",
+      "refersTo": "button-primary",
+      "description": "Structural diagonal transition between sections. Indigo to paper or paper to indigo. The brand's geometric grammar in CSS.",
+      "html": "<div class=\"ds-diagonal-divider ds-diagonal-divider--to-paper\"></div>",
+      "css": ".ds-diagonal-divider { width: 100%; height: 80px; position: relative; overflow: hidden; } .ds-diagonal-divider--to-paper { background: oklch(0.349 0.1206 281.85); clip-path: polygon(0 0, 100% 0, 100% 30%, 0 100%); } .ds-diagonal-divider--to-indigo { background: oklch(0.90 0.04 281.85); clip-path: polygon(0 0, 100% 0, 100% 30%, 0 100%); } @media (prefers-reduced-motion: reduce) { .ds-diagonal-divider { clip-path: none; height: 4px; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El Megáfono Constituyente",
+    "overview": "This system is the visual argument of a megaphone, not a brochure. Fundación VoxPopuli has spent 25 years amplifying human voice in the Colombian Caribbean — every design decision must carry that weight. The aesthetic is geometric and unapologetic: deep indigo as institutional bedrock, orange Caribe as civic energy, diagonal cuts as the visual grammar of disruption. Nothing here is decorative. Form is argument.\n\nThe typographic system is single-family, maximum-commitment. Plus Jakarta Sans at ExtraBold is the institutional voice at full volume; at Regular it is the patient pedagogue. The contrast is weight, not family. Headings do not murmur; they announce.\n\nMotion, when used, is structural — the skew animations reveal the diagonal geometry of the brand. A page without tension (chromatic and geometric) is a page that has forgotten what the organization stands for.",
+    "keyCharacteristics": [
+      "Dual chromatic tension: Índigo Fundacional vs. Naranja Caribe",
+      "Diagonal geometry at 8–15° via clip-path and skewX() as the structural motif",
+      "Single-family typography at extreme weight contrast (800 display, 400 body)",
+      "Flat depth model — elevation expressed through diagonal cuts and color planes",
+      "Images in polygonal frames with duotone indigo overlay; natural color revealed on hover",
+      "WCAG 2.1 AA throughout; connectivity-aware design"
+    ],
+    "rules": [
+      { "name": "The Tension Mandate", "body": "No screen may be purely indigo nor purely paper without the orange appearing as a structural element (CTA, accent geometry, or section divider). The chromatic tension is the brand's argument; neutralizing it neutralizes the organization's voice.", "section": "colors" },
+      { "name": "The Orange Rarity Rule", "body": "Naranja Caribe covers ≤20% of any given viewport. More than that and the energy becomes noise. Less than 5% and the brand becomes just another indigo institution.", "section": "colors" },
+      { "name": "The No-Warm-Background Rule", "body": "Vox Paper is the only permitted near-white. No warm-tinted neutrals. Any OKLCH token with hue 40–100 and chroma < 0.06 is prohibited.", "section": "colors" },
+      { "name": "The Single Voice Rule", "body": "One typeface, two weights in production: 400 and 800. SemiBold (600) is permitted for labels and subtitles. Loading four weights is unnecessary complexity and a connectivity cost.", "section": "typography" },
+      { "name": "The Uppercase Threshold Rule", "body": "Uppercase is reserved for Display headings, Label elements, and CTAs. Body copy and Headline text in sentence case or title case. All-caps body text is prohibited.", "section": "typography" },
+      { "name": "The Letter-Spacing Floor", "body": "Display and Headline letter-spacing minimum is -0.02em. Going tighter makes letters touch and reads as cramped.", "section": "typography" },
+      { "name": "The Flat-By-Default Rule", "body": "If you reach for box-shadow on a card, section, or static element, stop. Ask: can a diagonal cut or a color plane transition do this instead? Shadow is reserved for state change acknowledgment.", "section": "elevation" },
+      { "name": "The No-Wide-Shadow Rule", "body": "Shadows with blur radius ≥16px on static elements are prohibited. The ghost card pattern (1px border + wide drop shadow) is doubly prohibited.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use clip-path or transform: skewX() at 8–15° for section transitions, image frames, and hero CTAs.",
+      "Do apply duotone indigo overlay on all photography by default; reveal natural color on :hover.",
+      "Do use ExtraBold (800) uppercase for Display headings — the organization has something to say.",
+      "Do keep body text in Regular (400) at line-height 1.6, max 65–75ch, full contrast.",
+      "Do serve all images in WebP or AVIF, lazy-loaded, with explicit dimensions.",
+      "Do respect prefers-reduced-motion: disable skew animations and hover-reveal image effects.",
+      "Do verify contrast: body text ≥4.5:1, large text ≥3:1.",
+      "Do treat the orange as scarce: Naranja Caribe ≤20% of any viewport."
+    ],
+    "donts": [
+      "Don't use warm-tinted backgrounds. Vox Paper is the only permitted near-white.",
+      "Don't use generic SaaS aesthetics: soft cards, Notion-style layouts, rounded-everything.",
+      "Don't frame communities as passive recipients. Images must show people as agents.",
+      "Don't use orthogonal layouts with 90° corners and zero geometric tension.",
+      "Don't use corporate coldness: navy/gold palettes, government-website formalism.",
+      "Don't use gradient text (background-clip: text). Prohibited absolutely.",
+      "Don't use ghost-card patterns (1px border + box-shadow ≥16px blur).",
+      "Don't set border-radius > 8px on cards or containers.",
+      "Don't repeat uppercase tracked eyebrow labels above every section heading.",
+      "Don't use Squire Lemon outside the logomark. Absolute prohibition.",
+      "Don't load more than three type weights: 400, 600, and 800.",
+      "Don't use stock photography without duotone treatment and polygonal framing."
+    ]
+  }
+}
